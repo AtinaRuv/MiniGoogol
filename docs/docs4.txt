@@ -1,0 +1,1 @@
+Deep learning techniques use neural networks to process information in a way similar to the human brain.
